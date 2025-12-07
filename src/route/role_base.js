@@ -3,20 +3,8 @@ import verifyRole from '../middleware/verifyrole.js';
 import rolecheck from '../middleware/rolecheck.js';
 
 
-
-
-
-
-
-
-
 const router = express.Router();    
 
-
-
-router.get('/admin', verifyRole , rolecheck("admin"), (req, res) => {
-  res.send('welcome to admin page');
-});
 
 
 

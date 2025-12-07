@@ -14,7 +14,7 @@ const verifyRole = (req,res , next) => {
       
       const decode = jwt.verify(token, process.env.JWT_SECRET);
       req.user = decode;
-      console.log("decoded user inf" , decode);
+      console.log("decoded user info from verifyRole middleware" , decode);
       next();
     } catch (error) {
       return res.status(403).json({message : "forbidden access"})
